@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "Подписка на ответы ленты, выбор способа записи, надёжное сохранение настроек",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "Проверенные команды для MELK-OA10, без блокирующего «входа»",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
