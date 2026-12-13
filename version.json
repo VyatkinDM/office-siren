@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Проверенные команды для MELK-OA10, без блокирующего «входа»",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "ИК-управление лентой через ИК-передатчик телефона, тест пультов",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
