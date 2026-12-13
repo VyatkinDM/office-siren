@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "ИК-управление лентой через ИК-передатчик телефона, тест пультов",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "Снимает сопряжение с лентой (из-за него Bluetooth-команды не доходили)",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
