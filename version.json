@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "notes": "Обновления по воздуху, проверка геолокации перед поиском ленты",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "notes": "Профили контроллеров ленты (вход MELK), тест профилей, диагностика Bluetooth",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
