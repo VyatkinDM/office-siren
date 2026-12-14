@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "Снимает сопряжение с лентой (из-за него Bluetooth-команды не доходили)",
+  "versionCode": 9,
+  "versionName": "2.0",
+  "notes": "Новый дизайн в стиле iOS: плитки как в «Доме», плавное листание, большой ползунок яркости ленты. Обед по смене из календаря.",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
