@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.5",
-  "notes": "Исправлено: по команде «ушёл» экран не гас. Новый способ гасить экран без прав администратора.",
+  "versionCode": 15,
+  "versionName": "2.6",
+  "notes": "При возвращении домой открывается гаджет, а не экран блокировки. Через 10 минут без касаний гаджет возвращается на часы.",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
