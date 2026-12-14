@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.4",
-  "notes": "Сон экрана по расписанию (будни и выходные), сигналы «ушёл/пришёл» с iPhone, новое меню настроек с кнопкой «Обновить приложение» наверху.",
+  "versionCode": 14,
+  "versionName": "2.5",
+  "notes": "Исправлено: по команде «ушёл» экран не гас. Новый способ гасить экран без прав администратора.",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
