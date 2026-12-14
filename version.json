@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.6",
-  "notes": "При возвращении домой открывается гаджет, а не экран блокировки. Через 10 минут без касаний гаджет возвращается на часы.",
+  "versionCode": 16,
+  "versionName": "2.7",
+  "notes": "Гаджет сам убирает экран блокировки MIUI (когда PIN не задан).",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
