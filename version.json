@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "3.1",
-  "notes": "Команды с iPhone для гаджета: screen on / off / toggle (включить, выключить, переключить экран). Статус теперь показывает и ленту, и экран.",
+  "versionCode": 21,
+  "versionName": "3.2",
+  "notes": "Плавная анимация живых плиток: подложка растёт из плитки, текст проявляется, без рывков и вспышек. Команды screen on / off / toggle для кнопок iPhone.",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
