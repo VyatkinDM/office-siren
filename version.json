@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "3.4",
-  "notes": "Эфир камеры из любой сети через Tailscale: адрес в настройках камеры и в боте (кнопка «Ссылка на эфир»).",
+  "versionCode": 24,
+  "versionName": "3.5",
+  "notes": "Метка «Камера: эфир» на экране гаджета теперь выключена по умолчанию, включается в Настройки → Камера и движение. Эфир из любой сети через Tailscale.",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
