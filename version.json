@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "3.0",
-  "notes": "Бот: записка на экран (с отметкой, когда прочитали) и фото с камеры гаджета. Живые плитки теперь вырастают до размера 4 плиток, остальные остаются видны.",
+  "versionCode": 20,
+  "versionName": "3.1",
+  "notes": "Команды с iPhone для гаджета: screen on / off / toggle (включить, выключить, переключить экран). Статус теперь показывает и ленту, и экран.",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
