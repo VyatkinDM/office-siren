@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.2",
-  "notes": "Плавная анимация живых плиток: подложка растёт из плитки, текст проявляется, без рывков и вспышек. Команды screen on / off / toggle для кнопок iPhone.",
+  "versionCode": 22,
+  "versionName": "3.3",
+  "notes": "Камера: прямой эфир в браузере по домашнему Wi-Fi и датчик движения с кадром в Телеграм. В боте: «Камера и движение», «Тихо 1 час», выключение уведомлений. Настройки → Камера и движение.",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
