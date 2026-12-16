@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "3.8",
-  "notes": "В настройках видно связь с ntfy и последнюю команду с iPhone; если команда пришла при выключенном приёме, гаджет подскажет, где его включить.",
+  "versionCode": 28,
+  "versionName": "3.9",
+  "notes": "Гаджет не засыпает, пока ждёт команды с iPhone: «пришёл» будит экран, даже если он был полностью выключен. В шторке постоянное уведомление «Гаджет на связи».",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
