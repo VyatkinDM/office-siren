@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "3.7",
-  "notes": "Бот: «Выключить гаджет…» на 1, 3, 5, 8 часов, до смены (включится за час до начала), до утра или пока не включите.",
+  "versionCode": 27,
+  "versionName": "3.8",
+  "notes": "В настройках видно связь с ntfy и последнюю команду с iPhone; если команда пришла при выключенном приёме, гаджет подскажет, где его включить.",
   "apk": "https://raw.githubusercontent.com/VyatkinDM/office-siren/main/desk-gadget.apk"
 }
